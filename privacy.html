@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo Cleanup 개인정보처리방침</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "Noto Sans KR", "Malgun Gothic", sans-serif; line-height: 1.7; max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.5rem; margin-bottom: 4px; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; border-bottom: 1px solid #8884; padding-bottom: 4px; }
+  .meta { color: #888; font-size: 0.9rem; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid #8886; padding: 8px 10px; text-align: left; vertical-align: top; font-size: 0.95rem; }
+  th { background: #8882; }
+  .box { background: #8881; border-radius: 8px; padding: 12px 16px; margin: 12px 0; }
+</style>
+</head>
+<body>
+<h1>Photo Cleanup 개인정보처리방침</h1>
+<p class="meta">최종 수정일: 2026년 11월 14일 · 적용 대상: 안드로이드 앱 "Photo Cleanup" (패키지명 io.github.makdol4u.photocleanup)</p>
+
+<div class="box">
+<strong>한 줄 요약</strong><br>
+Photo Cleanup은 폰에 있는 사진을 <strong>폰 안에서만</strong> 살펴보고, 그 어떤 정보도 폰 밖으로 보내지 않습니다. 이 앱에는 <strong>인터넷 권한이 없고</strong>, 계정·광고·사용 분석 도구도 없습니다.
+</div>
+
+<h2>1. 앱이 하는 일</h2>
+<p>Photo Cleanup은 사용자가 고른 폴더의 사진을 살펴보아 같은 사진, 연속으로 찍은 사진, 흐리거나 실수로 찍힌 것으로 보이는 사진, 글자가 많은 임시 기록 사진 등을 후보로 보여 주고, 사용자가 직접 고른 사진을 휴지통으로 보낼 수 있게 돕는 사진 정리 앱입니다. 후보는 추정이며, 사진은 사용자가 직접 확인하고 고른 것만 휴지통으로 이동합니다.</p>
+
+<h2>2. 앱이 접근하는 정보</h2>
+<table>
+<tr><th>정보</th><th>이유</th><th>처리 위치</th></tr>
+<tr><td>폰에 저장된 사진(이미지 파일)과 그 정보: 촬영 시각, 폴더, 크기</td><td>사진을 분석해 정리 후보를 찾고, 화면에 보여 주기 위해</td><td>폰 안에서만 처리</td></tr>
+</table>
+<p>사진의 내용(얼굴이 있는지, 흐린지, 글자가 있는지, 풍경인지 등)은 앱에 포함된 분석 도구(Google ML Kit, MediaPipe, TensorFlow Lite/LiteRT의 온디바이스 모델)가 <strong>폰 안에서</strong> 계산합니다. 사진이나 분석 결과를 서버로 보내거나 모델을 인터넷에서 내려받지 않습니다.</p>
+
+<h2>3. 폰 밖으로 보내는 정보</h2>
+<p><strong>없습니다.</strong> 앱은 인터넷 권한을 요청하지 않으므로 사진, 분석 결과, 사용 기록, 기기 정보 어떤 것도 외부로 보낼 수 없습니다. 제3자에게 제공하거나 판매하지 않으며, 광고 식별자나 사용 분석 도구를 쓰지 않습니다.</p>
+
+<h2>4. 앱이 폰 안에 저장하는 정보</h2>
+<p>다음 정보는 앱의 전용 저장 공간(다른 앱이 읽을 수 없는 공간)에만 저장되며, 같은 사진을 다시 분석하지 않고 빨리 보여 주기 위해 쓰입니다.</p>
+<ul>
+<li>사진별 분석 결과: 선명도, 밝기, 얼굴·사람 유무, 글자 수, 풍경 여부 등 <strong>숫자와 간단한 값</strong> (사진 자체는 복사하지 않습니다)</li>
+<li>사용자가 고른 설정: 검색할 폴더, 사용설명서를 보지 않기로 한 기간</li>
+<li>"지운 사진 되돌리기"를 위한 기록: 휴지통으로 보낸 사진의 번호와 시각, 그리고 되돌리기 화면에 보여 줄 <strong>작은 미리보기 이미지</strong>(약 240픽셀)</li>
+</ul>
+<p>앱의 백업은 꺼져 있어서 이 정보가 클라우드 백업으로 올라가지 않습니다.</p>
+
+<h2>5. 사진을 지우는 방식</h2>
+<p>사용자가 고른 사진만 안드로이드의 휴지통으로 이동합니다. 이때 안드로이드 시스템 확인 창이 한 번 더 나오며, 휴지통에 간 사진은 보통 30일 동안 보관되어 되돌릴 수 있습니다. 앱은 휴지통을 비우거나 사진을 영구 삭제하지 않습니다.</p>
+
+<h2>6. 요청하는 권한</h2>
+<table>
+<tr><th>권한</th><th>이유</th></tr>
+<tr><td>사진 읽기 (READ_MEDIA_IMAGES, 안드로이드 12 이하는 READ_EXTERNAL_STORAGE)</td><td>정리할 사진을 찾고 분석하기 위해. 앱의 핵심 기능이며 이 권한이 없으면 사진을 정리할 수 없습니다.</td></tr>
+<tr><td>사용자가 선택한 사진 읽기 (READ_MEDIA_VISUAL_USER_SELECTED)</td><td>사용자가 "일부 사진만 허용"을 고른 경우 그 사진만 보기 위해</td></tr>
+</table>
+<p>위치, 카메라, 마이크, 연락처, 전화번호 등은 요청하지 않습니다.</p>
+
+<h2>7. 정보의 보관과 삭제</h2>
+<ul>
+<li>앱 안의 저장 정보는 <strong>앱을 삭제하면 모두 지워집니다.</strong></li>
+<li>앱을 삭제하지 않고 지우려면 안드로이드 설정 &gt; 앱 &gt; Photo Cleanup &gt; 저장공간 &gt; 데이터 삭제를 누르세요.</li>
+<li>개발자는 사용자의 정보를 갖고 있지 않으므로 별도의 삭제 요청 절차가 필요하지 않습니다.</li>
+</ul>
+
+<h2>8. 어린이</h2>
+<p>이 앱은 어린이를 주된 대상으로 하지 않으며, 어떤 연령의 사용자에게서도 개인정보를 수집하지 않습니다.</p>
+
+<h2>9. 방침의 변경</h2>
+<p>앱이 정보를 다루는 방식이 바뀌면 이 문서를 먼저 고치고 위의 최종 수정일을 바꿉니다. 인터넷 권한을 추가하거나 정보를 외부로 보내는 기능을 넣게 되면 새 기능을 배포하기 전에 이 방침에 그 내용을 적습니다.</p>
+
+<h2>10. 문의</h2>
+<p>개발자: 이흥용<br>이메일: <a href="mailto:makdol@naver.com">makdol@naver.com</a></p>
+</body>
+</html>
